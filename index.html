@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لمليشو</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="floaties" aria-hidden="true"></div>
+
+      <section class="panel intro-screen" id="introScreen">
+        <div class="kicker">خريطة الكتكوتة السرية</div>
+        <h1>اهربي بالكتكوتة وافتحي المفاجأة</h1>
+        <p>وصلي القطة الصغيرة للبوابة الوردية. تقدرين تستخدمين الأسهم أو أزرار الحركة.</p>
+        <button class="primary" id="startButton">ابدئي اللعبة</button>
+      </section>
+
+      <section class="game-shell hidden" id="gameScreen" aria-label="لعبة خريطة القطة">
+        <header class="game-top">
+          <div>
+            <div class="kicker">الميني قيم</div>
+            <h2>طلعي القطة من الخريطة</h2>
+          </div>
+          <div class="moves"><span id="moveCount">0</span> حركة</div>
+        </header>
+
+        <div class="board-wrap">
+          <div class="board" id="board" role="grid" aria-label="خريطة الهروب"></div>
+        </div>
+
+        <div class="controls" aria-label="أزرار الحركة">
+          <button class="icon-button" data-move="up" aria-label="فوق">↑</button>
+          <button class="icon-button" data-move="left" aria-label="يسار">←</button>
+          <button class="icon-button" data-move="down" aria-label="تحت">↓</button>
+          <button class="icon-button" data-move="right" aria-label="يمين">→</button>
+        </div>
+      </section>
+
+      <section class="panel win-screen hidden" id="winScreen">
+        <div class="celebration">🐾</div>
+        <h2>مبروك الفوز لملميشو يلا اضغطي التالي</h2>
+        <button class="primary" id="nextButton">التالي</button>
+      </section>
+
+      <section class="final-screen hidden" id="finalScreen">
+        <img src="assets/future-kitty.svg" alt="قطة لطيفة تذاكر" class="study-kitty" />
+        <div class="final-copy">
+          <div class="kicker">رسالة من المستقبل</div>
+          <h2>أنا إنتِ من المستقبل</h2>
+          <p>ونجحت في كل الاختبارات الجاية. كمّلي واجتهدي يا توأمي.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
